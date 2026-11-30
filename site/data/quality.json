@@ -34,7 +34,6 @@
  "regions_without_climate": [],
  "brands_without_wikidata": [
   "Bolívar",
-  "Dannemann",
   "Don Pepín García",
   "Drew Estate",
   "H. Upmann",
@@ -64,7 +63,15 @@
   "trinidad-coloniales",
   "trinidad-reyes"
  ],
- "country_mismatch_vs_wikidata": [],
+ "country_mismatch_vs_wikidata": [
+  {
+   "id": "dannemann-moods",
+   "seed": "Brasil",
+   "wikidata": [
+    "Alemanha"
+   ]
+  }
+ ],
  "unverified_cigars": [
   "dannemann-moods"
  ]

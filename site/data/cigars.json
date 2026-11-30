@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built_at": "2026-11-23T18:20:14+00:00",
+  "built_at": "2026-11-30T19:25:29+00:00",
   "version": "0.1.0",
   "mode": "auto",
   "sources": {
@@ -9,7 +9,7 @@
    "wikidata": "CACHE",
    "nasa_power": "ok",
    "faostat": "ok",
-   "openstreetmap": "ok",
+   "openstreetmap": "CACHE",
    "douane_fr": "ok",
    "douane_fr_historico": "ok",
    "cmt_espanha": "CACHE",
@@ -2820,6 +2820,14 @@
     ],
     "ptWhy": [
      "Charutos suaves: fortificados secos e frescos."
+    ]
+   },
+   "brandFacts": {
+    "qid": "Q12043680",
+    "url": "https://www.wikidata.org/wiki/Q12043680",
+    "inception_year": 1873,
+    "countries": [
+     "Alemanha"
     ]
    },
    "wikipedia": {
