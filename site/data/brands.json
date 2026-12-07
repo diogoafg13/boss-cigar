@@ -127,9 +127,9 @@
    ],
    "inDb": true,
    "fr": {
-    "n": 182,
+    "n": 87,
     "min": 5.5,
-    "max": 140.0
+    "max": 45.0
    }
   },
   {
@@ -152,11 +152,7 @@
     "República Dominicana"
    ],
    "inDb": false,
-   "fr": {
-    "n": 7,
-    "min": 14.5,
-    "max": 17.5
-   }
+   "fr": null
   },
   {
    "brand": "Baccarat",
@@ -262,11 +258,7 @@
     "Honduras"
    ],
    "inDb": true,
-   "fr": {
-    "n": 11,
-    "min": 5.0,
-    "max": 15.0
-   }
+   "fr": null
   },
   {
    "brand": "Carlos Toraño",
@@ -359,9 +351,9 @@
    "countries": [],
    "inDb": true,
    "fr": {
-    "n": 123,
+    "n": 1,
     "min": 2.6,
-    "max": 750.0
+    "max": 2.6
    }
   },
   {
@@ -637,7 +629,7 @@
    "countries": [],
    "inDb": false,
    "fr": {
-    "n": 31,
+    "n": 33,
     "min": 65.0,
     "max": 201.0
    }
@@ -938,7 +930,7 @@
    ],
    "inDb": true,
    "fr": {
-    "n": 58,
+    "n": 59,
     "min": 2.55,
     "max": 650.0
    }
@@ -960,7 +952,7 @@
    ],
    "inDb": true,
    "fr": {
-    "n": 12,
+    "n": 13,
     "min": 16.8,
     "max": 25.0
    }
@@ -1012,7 +1004,7 @@
    ],
    "inDb": true,
    "fr": {
-    "n": 47,
+    "n": 54,
     "min": 2.5,
     "max": 45.0
    }
@@ -1042,7 +1034,7 @@
    "countries": [],
    "inDb": false,
    "fr": {
-    "n": 9,
+    "n": 10,
     "min": 6.0,
     "max": 16.0
    }
@@ -1056,7 +1048,7 @@
    ],
    "inDb": true,
    "fr": {
-    "n": 33,
+    "n": 32,
     "min": 16.0,
     "max": 125.0
    }
@@ -1140,7 +1132,7 @@
    ],
    "inDb": false,
    "fr": {
-    "n": 36,
+    "n": 40,
     "min": 4.4,
     "max": 29.8
    }
@@ -1207,7 +1199,11 @@
     "República Dominicana"
    ],
    "inDb": false,
-   "fr": null
+   "fr": {
+    "n": 1,
+    "min": 15.0,
+    "max": 15.0
+   }
   },
   {
    "brand": "Quintero",
@@ -1268,7 +1264,7 @@
    "countries": [],
    "inDb": true,
    "fr": {
-    "n": 45,
+    "n": 48,
     "min": 3.4,
     "max": 150.0
    }
@@ -1282,9 +1278,9 @@
    ],
    "inDb": true,
    "fr": {
-    "n": 45,
+    "n": 46,
     "min": 7.7,
-    "max": 195.0
+    "max": 572.0
    }
   },
   {
@@ -1478,7 +1474,7 @@
    "fr": {
     "n": 4,
     "min": 2.2,
-    "max": 3.22
+    "max": 3.4
    }
   },
   {
@@ -1619,11 +1615,7 @@
     "República Dominicana"
    ],
    "inDb": false,
-   "fr": {
-    "n": 14,
-    "min": 5.9,
-    "max": 9.9
-   }
+   "fr": null
   },
   {
    "brand": "Zica",

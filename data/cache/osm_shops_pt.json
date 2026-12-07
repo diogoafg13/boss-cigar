@@ -167,6 +167,17 @@
  {
   "city": "Funchal",
   "kind": "tobacco",
+  "lat": 32.647861,
+  "lng": -16.904078,
+  "name": "Herculano Cunha",
+  "opening_hours": null,
+  "osm": "https://www.openstreetmap.org/node/6158654343",
+  "street": null,
+  "website": null
+ },
+ {
+  "city": "Funchal",
+  "kind": "tobacco",
   "lat": 32.648578,
   "lng": -16.902056,
   "name": "Tabacaria Império",
@@ -233,19 +244,8 @@
  {
   "city": "Lisboa",
   "kind": "tobacco",
-  "lat": 38.726268,
-  "lng": -9.15586,
-  "name": "Tabacaria, Papelaria E Livraria Helada, Lda.",
-  "opening_hours": null,
-  "osm": "https://www.openstreetmap.org/node/9742149653",
-  "street": "Rua Marquês de Subserra 6",
-  "website": null
- },
- {
-  "city": "Lisboa (Belém)",
-  "kind": "tobacco",
-  "lat": 38.695159,
-  "lng": -9.214151,
+  "lat": 38.69514,
+  "lng": -9.214129,
   "name": "Tabacaria Verdanis",
   "opening_hours": null,
   "osm": "https://www.openstreetmap.org/node/11919734414",
@@ -253,14 +253,14 @@
   "website": null
  },
  {
-  "city": "Lisboa (Belém)",
+  "city": "Lisboa",
   "kind": "tobacco",
-  "lat": 38.695177,
-  "lng": -9.214145,
-  "name": "Tabacaria Verdanis",
+  "lat": 38.726268,
+  "lng": -9.15586,
+  "name": "Tabacaria, Papelaria E Livraria Helada, Lda.",
   "opening_hours": null,
-  "osm": "https://www.openstreetmap.org/way/1064534244",
-  "street": "Rua Bartolomeu Dias 164",
+  "osm": "https://www.openstreetmap.org/node/9742149653",
+  "street": "Rua Marquês de Subserra 6",
   "website": null
  },
  {
@@ -412,7 +412,7 @@
   "lat": 38.67209,
   "lng": -9.232931,
   "name": "Tabacaria Novo Dia",
-  "opening_hours": "Seg a Sab das 8 às 13 e das 15 às 19; Domingo e Feriados encerrado",
+  "opening_hours": "Mo-Sa 08:00-13:00,15:00-19:00; Su,PH off",
   "osm": "https://www.openstreetmap.org/node/6439763530",
   "street": "Largo da República 4",
   "website": null

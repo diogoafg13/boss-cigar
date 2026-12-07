@@ -39,11 +39,16 @@
    "date": "2026-11-01",
    "edition": "Arrêté du 29 septembre 2026, applicable au 1er novembre 2026",
    "n": 3665
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "Arrêté du 25 novembre 2026, applicable au 1er janvier 2027",
+   "n": 3458
   }
  ],
- "n_changed": 1272,
- "n_anomalies": 98,
- "median_pct": 4.8,
+ "n_changed": 1195,
+ "n_anomalies": 99,
+ "median_pct": 4.9,
  "up": [
   {
    "label": "Flor de Selva Botte B20 E1",
@@ -161,6 +166,15 @@
    "to": 3.3,
    "since": "2025-01-14",
    "pct": 57.1
+  },
+  {
+   "label": "Casa Magna Liga F Robusto (coffret)",
+   "brand": "Casa Magna",
+   "pack_size": 10,
+   "from": 10.0,
+   "to": 15.5,
+   "since": "2025-01-14",
+   "pct": 55.0
   },
   {
    "label": "Flor de Selva Botte EG1",
@@ -395,27 +409,9 @@
    "to": 2.7,
    "since": "2025-01-14",
    "pct": 35.0
-  },
-  {
-   "label": "Flor de Selva Botte R1 Semanario",
-   "brand": "Flor de Selva",
-   "pack_size": 7,
-   "from": 2.0,
-   "to": 2.7,
-   "since": "2025-01-14",
-   "pct": 35.0
   }
  ],
  "down": [
-  {
-   "label": "Camacho Scorpion Black robusto BDL",
-   "brand": "Camacho",
-   "pack_size": 5,
-   "from": 8.9,
-   "to": 5.0,
-   "since": "2025-01-14",
-   "pct": -43.8
-  },
   {
    "label": "Rocky Patel Seed To Smoke Toro (Fagot)",
    "brand": "Rocky Patel",
@@ -462,15 +458,6 @@
    "pct": -28.6
   },
   {
-   "label": "Maestranza Duque",
-   "brand": "Maestranza",
-   "pack_size": 10,
-   "from": 16.9,
-   "to": 12.2,
-   "since": "2025-01-14",
-   "pct": -27.8
-  },
-  {
    "label": "Orient - Série Cities - Ispahan - ( Boîte )",
    "brand": "Orient",
    "pack_size": 20,
@@ -498,15 +485,6 @@
    "pct": -27.3
   },
   {
-   "label": "Maestranza Conde",
-   "brand": "Maestranza",
-   "pack_size": 10,
-   "from": 15.0,
-   "to": 11.0,
-   "since": "2025-01-14",
-   "pct": -26.7
-  },
-  {
    "label": "Orient - Série Cities - Istanbul - ( Boîte )",
    "brand": "Orient",
    "pack_size": 20,
@@ -523,15 +501,6 @@
    "to": 21.7,
    "since": "2026-01-01",
    "pct": -25.2
-  },
-  {
-   "label": "Maestranza Vizconde",
-   "brand": "Maestranza",
-   "pack_size": 10,
-   "from": 16.0,
-   "to": 12.0,
-   "since": "2025-01-14",
-   "pct": -25.0
   },
   {
    "label": "La Estancia #60, en 10 ciagres",
@@ -586,6 +555,42 @@
    "to": 8.9,
    "since": "2025-01-14",
    "pct": -19.1
+  },
+  {
+   "label": "Flores Y Rodrigues 10th Aniversary  Gran Toro (coffret)",
+   "brand": "Flores",
+   "pack_size": 24,
+   "from": 15.9,
+   "to": 13.0,
+   "since": "2025-01-14",
+   "pct": -18.2
+  },
+  {
+   "label": "Villa Zamorano Reserva Toro",
+   "brand": "Villa Zamorano",
+   "pack_size": 25,
+   "from": 9.8,
+   "to": 8.2,
+   "since": "2025-01-14",
+   "pct": -16.3
+  },
+  {
+   "label": "La Estancia #52, en 10 ciagres",
+   "brand": "La estancia",
+   "pack_size": 10,
+   "from": 37.0,
+   "to": 31.0,
+   "since": "2025-01-14",
+   "pct": -16.2
+  },
+  {
+   "label": "Qorum Classic Short Robusto",
+   "brand": "Qorum",
+   "pack_size": 10,
+   "from": 6.5,
+   "to": 5.5,
+   "since": "2026-01-01",
+   "pct": -15.4
   }
  ],
  "brands": [
@@ -648,6 +653,11 @@
    "brand": "Macanudo",
    "n": 18,
    "median_pct": 9.0
+  },
+  {
+   "brand": "PDR",
+   "n": 5,
+   "median_pct": 8.7
   },
   {
    "brand": "Balmoral",
@@ -715,12 +725,12 @@
    "median_pct": 4.9
   },
   {
-   "brand": "Bolívar",
+   "brand": "Bolivar",
    "n": 8,
    "median_pct": 4.8
   },
   {
-   "brand": "H. Upmann",
+   "brand": "H.Upmann",
    "n": 22,
    "median_pct": 4.8
   },
@@ -730,7 +740,7 @@
    "median_pct": 4.8
   },
   {
-   "brand": "San Cristóbal de la Habana",
+   "brand": "San Cristobal de la Habana",
    "n": 5,
    "median_pct": 4.8
   },
@@ -745,7 +755,7 @@
    "median_pct": 4.7
   },
   {
-   "brand": "Partagás",
+   "brand": "Partagas",
    "n": 42,
    "median_pct": 4.7
   },
@@ -806,13 +816,8 @@
   },
   {
    "brand": "Saga",
-   "n": 7,
+   "n": 6,
    "median_pct": 4.1
-  },
-  {
-   "brand": "Arturo Fuente",
-   "n": 70,
-   "median_pct": 4.0
   },
   {
    "brand": "El Sublimado",
@@ -833,11 +838,6 @@
    "brand": "Asylum",
    "n": 16,
    "median_pct": 3.1
-  },
-  {
-   "brand": "Davidoff",
-   "n": 32,
-   "median_pct": 2.9
   },
   {
    "brand": "Guantanamera",
@@ -870,6 +870,11 @@
    "median_pct": 1.8
   },
   {
+   "brand": "Maestranza",
+   "n": 8,
+   "median_pct": 0.0
+  },
+  {
    "brand": "Fuente Fuente Opus X",
    "n": 7,
    "median_pct": -5.1
@@ -886,8 +891,8 @@
   },
   {
    "brand": "Machetero",
-   "n": 10,
-   "median_pct": -11.3
+   "n": 12,
+   "median_pct": -12.4
   },
   {
    "brand": "Qorum",
@@ -898,14 +903,27 @@
    "brand": "Orient",
    "n": 5,
    "median_pct": -25.8
-  },
-  {
-   "brand": "Maestranza",
-   "n": 5,
-   "median_pct": -26.7
   }
  ],
  "removed": [
+  {
+   "label": "\"03\" robusto gorda",
+   "pack_size": 25,
+   "last_eur": 8.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "\"04\" corona",
+   "pack_size": 25,
+   "last_eur": 6.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "\"O5\" long robusto",
+   "pack_size": 25,
+   "last_eur": 8.0,
+   "last_seen": "2026-11-01"
+  },
   {
    "label": "1 ea La Historia EIII,Encore Majestic & Pledge Prequel",
    "pack_size": 3,
@@ -1027,6 +1045,588 @@
    "last_seen": "2026-09-01"
   },
   {
+   "label": "Aroma de Nicaragua original blend robusto",
+   "pack_size": 20,
+   "last_eur": 14.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Ffox Angel's Share Perfection X",
+   "pack_size": 32,
+   "last_eur": 56.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Amor Sensual",
+   "pack_size": 20,
+   "last_eur": 84.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Anejo #46 Corona Gorda",
+   "pack_size": 25,
+   "last_eur": 30.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Anejo Tres Ocho 8-8-8",
+   "pack_size": 24,
+   "last_eur": 31.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Anejo#48 Churchill",
+   "pack_size": 25,
+   "last_eur": 37.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Anejo#49  Double Corona",
+   "pack_size": 25,
+   "last_eur": 39.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Anejo#50 Robusto",
+   "pack_size": 25,
+   "last_eur": 33.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Anejo#55 Pyramid",
+   "pack_size": 25,
+   "last_eur": 39.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Anejo#60",
+   "pack_size": 25,
+   "last_eur": 37.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Anejo#77 Shark",
+   "pack_size": 20,
+   "last_eur": 42.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Canones",
+   "pack_size": 20,
+   "last_eur": 26.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente ch°teau Fuente",
+   "pack_size": 20,
+   "last_eur": 17.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Château Cuban Belicoso",
+   "pack_size": 24,
+   "last_eur": 21.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Château Fuente",
+   "pack_size": 10,
+   "last_eur": 16.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Château Fuente Royal Salute",
+   "pack_size": 10,
+   "last_eur": 26.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Château King B",
+   "pack_size": 18,
+   "last_eur": 28.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Château Pyramid",
+   "pack_size": 25,
+   "last_eur": 26.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Château Queen B",
+   "pack_size": 18,
+   "last_eur": 19.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Cubanitos",
+   "pack_size": 10,
+   "last_eur": 6.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Deseos d'Amor",
+   "pack_size": 20,
+   "last_eur": 74.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Destino Al Siglo de Amistad",
+   "pack_size": 13,
+   "last_eur": 57.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Destino Al Siglo de Amor",
+   "pack_size": 13,
+   "last_eur": 60.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Destino Al Siglo de Familias",
+   "pack_size": 13,
+   "last_eur": 61.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Destino Al Siglo de Passion",
+   "pack_size": 13,
+   "last_eur": 65.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Don Carlos Double-Robusto",
+   "pack_size": 25,
+   "last_eur": 33.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente don Carlos Eye of the Bull",
+   "pack_size": 20,
+   "last_eur": 35.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Don Carlos Numéro 2 Pyramid",
+   "pack_size": 25,
+   "last_eur": 39.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Don Carlos Numéro 3",
+   "pack_size": 25,
+   "last_eur": 27.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Don Carlos Numéro 4",
+   "pack_size": 25,
+   "last_eur": 25.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Don Carlos Personal Réserve",
+   "pack_size": 20,
+   "last_eur": 52.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Don Carlos Res,Sup.robusto",
+   "pack_size": 15,
+   "last_eur": 31.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Don Carlos Res,Sup.robusto",
+   "pack_size": 25,
+   "last_eur": 26.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Don Carlos The Man",
+   "pack_size": 20,
+   "last_eur": 58.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Don Carlos The Man's 80Th",
+   "pack_size": 20,
+   "last_eur": 43.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente double ch°teau Fuente",
+   "pack_size": 20,
+   "last_eur": 21.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Double-Château",
+   "pack_size": 10,
+   "last_eur": 20.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente exquisitos",
+   "pack_size": 50,
+   "last_eur": 6.9,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Ffox 20TH Anniv Father et Son",
+   "pack_size": 20,
+   "last_eur": 74.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Ffox 20TH Anniv God's Whisper",
+   "pack_size": 20,
+   "last_eur": 82.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Ffox 20TH Anniv Power of Dream",
+   "pack_size": 20,
+   "last_eur": 79.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Ffox 20TH Anniv,Believe",
+   "pack_size": 20,
+   "last_eur": 73.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Ffox Angel's Share Fuente Fuente",
+   "pack_size": 32,
+   "last_eur": 46.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Ffox Angel's Share Robusto",
+   "pack_size": 29,
+   "last_eur": 55.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Ffox Angell's Share Reserva d'Château",
+   "pack_size": 32,
+   "last_eur": 60.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Ffox Love Affair",
+   "pack_size": 18,
+   "last_eur": 50.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente ffox Super Belicoso",
+   "pack_size": 29,
+   "last_eur": 59.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente flor de fina",
+   "pack_size": 25,
+   "last_eur": 16.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente GOF by Carlito Double-Robusto",
+   "pack_size": 8,
+   "last_eur": 60.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente GOF by Don Carlos Robusto Tubo",
+   "pack_size": 8,
+   "last_eur": 55.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Gran Reserva Rothschilds",
+   "pack_size": 25,
+   "last_eur": 15.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Hemingway Best Seller",
+   "pack_size": 25,
+   "last_eur": 22.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Hemingway Between The Lines",
+   "pack_size": 25,
+   "last_eur": 54.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Hemingway Classic",
+   "pack_size": 25,
+   "last_eur": 28.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Hemingway Masterpice",
+   "pack_size": 10,
+   "last_eur": 56.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Hemingway short-story",
+   "pack_size": 25,
+   "last_eur": 16.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Hemingway Signature",
+   "pack_size": 25,
+   "last_eur": 24.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Hemingway Untold Story",
+   "pack_size": 25,
+   "last_eur": 54.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Hemingway Work Of Art Maduro",
+   "pack_size": 25,
+   "last_eur": 26.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente numéro 4",
+   "pack_size": 25,
+   "last_eur": 14.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X Belicoso XXX",
+   "pack_size": 42,
+   "last_eur": 43.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X Double-Corona",
+   "pack_size": 32,
+   "last_eur": 69.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X Double-Robusto",
+   "pack_size": 42,
+   "last_eur": 58.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X Double-Robusto Tubo",
+   "pack_size": 8,
+   "last_eur": 70.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente opus X Fuente Fuente",
+   "pack_size": 32,
+   "last_eur": 46.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X Magnum O",
+   "pack_size": 36,
+   "last_eur": 59.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X Perfection #2",
+   "pack_size": 29,
+   "last_eur": 63.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X Perfection #4",
+   "pack_size": 42,
+   "last_eur": 41.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X Perfection 888",
+   "pack_size": 24,
+   "last_eur": 66.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X perfection X",
+   "pack_size": 32,
+   "last_eur": 56.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X Pussy Cats",
+   "pack_size": 39,
+   "last_eur": 42.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X Res du château",
+   "pack_size": 32,
+   "last_eur": 59.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X robusto",
+   "pack_size": 29,
+   "last_eur": 55.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X Story Black",
+   "pack_size": 4,
+   "last_eur": 140.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X Story Blue",
+   "pack_size": 4,
+   "last_eur": 140.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X Story Macassar Ebony",
+   "pack_size": 4,
+   "last_eur": 140.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X Story Red",
+   "pack_size": 4,
+   "last_eur": 140.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Opus X Story Yellow",
+   "pack_size": 4,
+   "last_eur": 140.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Oxo Oscuro Oro Belicoso XXX",
+   "pack_size": 42,
+   "last_eur": 47.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Oxo Oscuro Oro Double-Robusto",
+   "pack_size": 42,
+   "last_eur": 63.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Oxo Oscuro Oro Fuente Fuente",
+   "pack_size": 32,
+   "last_eur": 48.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Oxo Oscuro Oro Perfection #4",
+   "pack_size": 42,
+   "last_eur": 45.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Oxo Oscuro Oro Perfection X",
+   "pack_size": 32,
+   "last_eur": 60.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Oxo Oscuro Oro Reserve du Château",
+   "pack_size": 32,
+   "last_eur": 64.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Oxo Oscuro Oro Robusto",
+   "pack_size": 29,
+   "last_eur": 56.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Oxo Oscuro Oro Super Belicoso",
+   "pack_size": 29,
+   "last_eur": 60.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Pasion d'Amor",
+   "pack_size": 20,
+   "last_eur": 79.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Perfection 77 Shark",
+   "pack_size": 36,
+   "last_eur": 60.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Presidente",
+   "pack_size": 25,
+   "last_eur": 35.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Rainforest Delight",
+   "pack_size": 50,
+   "last_eur": 7.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Rosado Magnum R44",
+   "pack_size": 44,
+   "last_eur": 16.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Rosado magnum R52",
+   "pack_size": 25,
+   "last_eur": 18.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Rosado magnum R54",
+   "pack_size": 25,
+   "last_eur": 20.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Rosado magnum R56",
+   "pack_size": 25,
+   "last_eur": 19.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Rosado Magnum R58",
+   "pack_size": 25,
+   "last_eur": 21.2,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Rosado Magnum R60",
+   "pack_size": 24,
+   "last_eur": 31.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Arturo Fuente Spanish Lonsdales Maduro",
+   "pack_size": 25,
+   "last_eur": 14.3,
+   "last_seen": "2026-11-01"
+  },
+  {
    "label": "Asylum 13 April fool's  2023  90 x 9",
    "pack_size": 3,
    "last_eur": 60.0,
@@ -1055,6 +1655,48 @@
    "pack_size": 20,
    "last_eur": 95.0,
    "last_seen": "2026-01-01"
+  },
+  {
+   "label": "Avo Expresivo Churchill",
+   "pack_size": 5,
+   "last_eur": 17.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Avo Expresivo Churchill (coffret)",
+   "pack_size": 20,
+   "last_eur": 17.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Avo Expresivo Robusto",
+   "pack_size": 5,
+   "last_eur": 16.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Avo Expresivo Robusto (coffret)",
+   "pack_size": 20,
+   "last_eur": 16.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Avo Expresivo Toro",
+   "pack_size": 5,
+   "last_eur": 17.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Avo Expresivo Toro (coffret)",
+   "pack_size": 20,
+   "last_eur": 17.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Avo Heritage Robusto (coffret)",
+   "pack_size": 20,
+   "last_eur": 14.5,
+   "last_seen": "2026-11-01"
   },
   {
    "label": "Balmoral Serie Signaturas Paso Doble Brindis Toro",
@@ -1169,6 +1811,108 @@
    "pack_size": 16,
    "last_eur": 6.9,
    "last_seen": "2026-01-01"
+  },
+  {
+   "label": "Bundle Selection by Cusano Churchill ND",
+   "pack_size": 16,
+   "last_eur": 5.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Bundle Selection by Cusano Corona ND",
+   "pack_size": 16,
+   "last_eur": 4.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Bundle Selection by Cusano Lonsdale ND",
+   "pack_size": 16,
+   "last_eur": 4.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Bundle Selection by Cusano Robusto ND",
+   "pack_size": 16,
+   "last_eur": 4.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Bundle Selection by Cusano Robusto ND Tubos",
+   "pack_size": 9,
+   "last_eur": 5.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Bundle Selection by Cusano Short Robusto ND",
+   "pack_size": 16,
+   "last_eur": 3.9,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Camacho Connecticut Robusto (coffret)",
+   "pack_size": 20,
+   "last_eur": 14.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Camacho Connecticut Toro",
+   "pack_size": 4,
+   "last_eur": 15.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Camacho Corojo Robusto",
+   "pack_size": 4,
+   "last_eur": 14.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Camacho Corojo Robusto (coffret)",
+   "pack_size": 20,
+   "last_eur": 14.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Camacho Corojo Toro",
+   "pack_size": 4,
+   "last_eur": 15.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Camacho Ecuador Robusto (coffret)",
+   "pack_size": 20,
+   "last_eur": 14.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Camacho Nicaragua Gran Churchill (coffret)",
+   "pack_size": 20,
+   "last_eur": 14.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Camacho Nicaragua Robusto (coffret)",
+   "pack_size": 20,
+   "last_eur": 10.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Camacho Nicaragua Toro (coffret)",
+   "pack_size": 20,
+   "last_eur": 12.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Camacho Scorpion Black robusto BDL",
+   "pack_size": 5,
+   "last_eur": 5.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Camacho Scorpion Yellow robusto BDL",
+   "pack_size": 5,
+   "last_eur": 8.9,
+   "last_seen": "2026-11-01"
   },
   {
    "label": "CAO Arcana Firewalker Toro",
@@ -1363,10 +2107,118 @@
    "last_seen": "2026-01-01"
   },
   {
+   "label": "Cusano Reserva  Robusto n°11 (coffret)",
+   "pack_size": 25,
+   "last_eur": 5.9,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Cusano Reserva  Robusto n°12 (coffret)",
+   "pack_size": 25,
+   "last_eur": 5.9,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Cusano Reserva  Toro (coffret)",
+   "pack_size": 25,
+   "last_eur": 6.9,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff \"C\" Edition 2025",
+   "pack_size": 10,
+   "last_eur": 55.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Aniversario Double R",
+   "pack_size": 25,
+   "last_eur": 42.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Aniversario Entreacto",
+   "pack_size": 20,
+   "last_eur": 15.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Aniversario Entreacto",
+   "pack_size": 4,
+   "last_eur": 15.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Aniversario N°1 LE 2023",
+   "pack_size": 10,
+   "last_eur": 69.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Aniversario N°3 (coffret)",
+   "pack_size": 10,
+   "last_eur": 32.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Aniversario N°3 Tubos",
+   "pack_size": 3,
+   "last_eur": 34.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Aniversario Short Perfecto",
+   "pack_size": 4,
+   "last_eur": 25.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Aniversario Short Perfecto (coffret)",
+   "pack_size": 25,
+   "last_eur": 25.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Aniversario Special R",
+   "pack_size": 25,
+   "last_eur": 28.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Aniversario Special R",
+   "pack_size": 4,
+   "last_eur": 28.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Aniversario Special R Tubos",
+   "pack_size": 3,
+   "last_eur": 30.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Aniversario Special T",
+   "pack_size": 20,
+   "last_eur": 33.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Aniversario Special T",
+   "pack_size": 4,
+   "last_eur": 33.0,
+   "last_seen": "2026-11-01"
+  },
+  {
    "label": "Davidoff Dominicana Robusto (Coffret)",
    "pack_size": 10,
    "last_eur": 31.0,
    "last_seen": "2026-01-01"
+  },
+  {
+   "label": "Davidoff Dominicana Short Robusto (Coffret)",
+   "pack_size": 10,
+   "last_eur": 27.0,
+   "last_seen": "2026-11-01"
   },
   {
    "label": "Davidoff Dominicana Toro (Coffret)",
@@ -1375,10 +2227,220 @@
    "last_seen": "2026-01-01"
   },
   {
+   "label": "Davidoff Escurio 10th Anniv. LE 2025",
+   "pack_size": null,
+   "last_eur": 37.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Escurio Gran Perfecto",
+   "pack_size": 3,
+   "last_eur": 25.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Escurio Gran Toro",
+   "pack_size": 12,
+   "last_eur": 27.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Escurio Gran Toro",
+   "pack_size": 4,
+   "last_eur": 27.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Escurio Petit Robusto",
+   "pack_size": 14,
+   "last_eur": 16.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Escurio Petit Robusto",
+   "pack_size": 4,
+   "last_eur": 16.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Escurio Robusto (coffret)",
+   "pack_size": 12,
+   "last_eur": 23.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Escurio Robusto Tubos",
+   "pack_size": 4,
+   "last_eur": 25.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Figurado Selection",
+   "pack_size": 6,
+   "last_eur": 27.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff GC N°2 (coffret)",
+   "pack_size": 25,
+   "last_eur": 22.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff GC N°3 (coffret)",
+   "pack_size": 25,
+   "last_eur": 20.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff GC N°5 (coffret)",
+   "pack_size": 25,
+   "last_eur": 15.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Grand Cru Diademas Finas LE 2024",
+   "pack_size": 10,
+   "last_eur": 59.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Grand cru n °2",
+   "pack_size": 5,
+   "last_eur": 22.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Grand cru n °5",
+   "pack_size": 5,
+   "last_eur": 15.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Grand Cru Robusto",
+   "pack_size": 25,
+   "last_eur": 25.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Grand Cru Toro",
+   "pack_size": 25,
+   "last_eur": 29.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Maduro Robusto",
+   "pack_size": 20,
+   "last_eur": 55.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Maduro Toro",
+   "pack_size": 20,
+   "last_eur": 60.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Master Selection Edition 2012",
+   "pack_size": 10,
+   "last_eur": 43.0,
+   "last_seen": "2026-11-01"
+  },
+  {
    "label": "Davidoff Master Selection Edition 2014",
    "pack_size": 10,
    "last_eur": 43.0,
    "last_seen": "2026-01-01"
+  },
+  {
+   "label": "Davidoff Millenium Petit Corona",
+   "pack_size": 5,
+   "last_eur": 15.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Millenium Piramides",
+   "pack_size": 10,
+   "last_eur": 35.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Millenium Piramides",
+   "pack_size": 4,
+   "last_eur": 35.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Millenium Robusto",
+   "pack_size": 25,
+   "last_eur": 29.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Millenium Robusto",
+   "pack_size": 4,
+   "last_eur": 29.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Millenium Short Robusto",
+   "pack_size": 20,
+   "last_eur": 24.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Millenium Short Robusto",
+   "pack_size": 4,
+   "last_eur": 24.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Millenium Toro",
+   "pack_size": 10,
+   "last_eur": 33.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Millenium Toro",
+   "pack_size": 4,
+   "last_eur": 33.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Millennium Lancero LE 2023",
+   "pack_size": 10,
+   "last_eur": 40.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Nicaragua 10th Anniversary LE 2023",
+   "pack_size": 12,
+   "last_eur": 45.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Nicaragua Diadema",
+   "pack_size": 12,
+   "last_eur": 30.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Nicaragua Diadema",
+   "pack_size": 4,
+   "last_eur": 30.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Nicaragua Robusto",
+   "pack_size": 12,
+   "last_eur": 23.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Nicaragua Robusto Box Press",
+   "pack_size": 12,
+   "last_eur": 24.5,
+   "last_seen": "2026-11-01"
   },
   {
    "label": "Davidoff Nicaragua Robusto Box Press",
@@ -1387,16 +2449,448 @@
    "last_seen": "2026-01-01"
   },
   {
+   "label": "Davidoff Nicaragua Robusto Tubos",
+   "pack_size": 4,
+   "last_eur": 25.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Nicaragua Short Corona",
+   "pack_size": 5,
+   "last_eur": 16.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Nicaragua Short Corona (coffret)",
+   "pack_size": 14,
+   "last_eur": 16.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Nicaragua Toro",
+   "pack_size": 4,
+   "last_eur": 28.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Nicaragua Toro (coffret)",
+   "pack_size": 12,
+   "last_eur": 28.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Oro Blanco",
+   "pack_size": 1,
+   "last_eur": 600.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Oro Blanco (coffret)",
+   "pack_size": 10,
+   "last_eur": 600.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Oro Blanco 111 years",
+   "pack_size": 1,
+   "last_eur": 750.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Oro Blanco 111 years (coffret)",
+   "pack_size": 10,
+   "last_eur": 750.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Premium Selection",
+   "pack_size": 9,
+   "last_eur": 23.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Primeros",
+   "pack_size": 6,
+   "last_eur": 7.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Primeros Nicaragua",
+   "pack_size": 6,
+   "last_eur": 7.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Puro Dominicano Corona Larga",
+   "pack_size": 5,
+   "last_eur": 23.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Puro Dominicano Corona Larga (coffret)",
+   "pack_size": 12,
+   "last_eur": 23.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Puro Dominicano Perfecto",
+   "pack_size": 5,
+   "last_eur": 25.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Puro Dominicano Perfecto (coffret)",
+   "pack_size": 12,
+   "last_eur": 25.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Puro Dominicano Short Robusto",
+   "pack_size": 5,
+   "last_eur": 20.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Puro Dominicano Short Robusto (coffret)",
+   "pack_size": 12,
+   "last_eur": 20.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Robusto Selection",
+   "pack_size": 5,
+   "last_eur": 24.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Royal Release Robusto (coffret)",
+   "pack_size": 10,
+   "last_eur": 120.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Royal Release Salomones",
+   "pack_size": 10,
+   "last_eur": 150.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Selection Black Robusto Tubos",
+   "pack_size": 3,
+   "last_eur": 26.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Selection White Tubos",
+   "pack_size": 3,
+   "last_eur": 24.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Signature 1000 (coffret)",
+   "pack_size": 25,
+   "last_eur": 13.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Signature 2000",
+   "pack_size": 10,
+   "last_eur": 18.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Signature 2000",
+   "pack_size": 25,
+   "last_eur": 18.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Signature 2000",
+   "pack_size": 5,
+   "last_eur": 18.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Signature 2000 Tubos",
+   "pack_size": 20,
+   "last_eur": 20.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Signature 2000 Tubos",
+   "pack_size": 4,
+   "last_eur": 20.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Signature 6000",
+   "pack_size": 4,
+   "last_eur": 22.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Signature 6000 (coffret)",
+   "pack_size": 25,
+   "last_eur": 22.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Signature Ambassadrice",
+   "pack_size": 25,
+   "last_eur": 11.5,
+   "last_seen": "2026-11-01"
+  },
+  {
    "label": "Davidoff Signature Ambassadrice (coffret)",
    "pack_size": 10,
    "last_eur": 11.5,
    "last_seen": "2026-01-01"
   },
   {
+   "label": "Davidoff Signature Exquisitos",
+   "pack_size": 10,
+   "last_eur": 4.5,
+   "last_seen": "2026-11-01"
+  },
+  {
    "label": "Davidoff Signature No.1 LE 2023",
    "pack_size": 10,
    "last_eur": 39.0,
    "last_seen": "2026-01-01"
+  },
+  {
+   "label": "Davidoff Signature N°2",
+   "pack_size": 10,
+   "last_eur": 21.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Signature N°2",
+   "pack_size": 5,
+   "last_eur": 21.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Signature N°2 Tubos",
+   "pack_size": 4,
+   "last_eur": 23.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Signature Toro EU",
+   "pack_size": 25,
+   "last_eur": 27.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Signature Toro EU",
+   "pack_size": 4,
+   "last_eur": 27.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Voyager BB Gran Robusto",
+   "pack_size": 8,
+   "last_eur": 36.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Voyager Primeros",
+   "pack_size": 6,
+   "last_eur": 7.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Voyager WB Gran Robusto",
+   "pack_size": 8,
+   "last_eur": 36.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Voyager WSC Gran Robusto",
+   "pack_size": 8,
+   "last_eur": 41.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff WSC Aristocrat Churchill",
+   "pack_size": 20,
+   "last_eur": 31.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff WSC Aristocrat Churchill",
+   "pack_size": 4,
+   "last_eur": 31.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff WSC Artist Petit Corona",
+   "pack_size": 20,
+   "last_eur": 17.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff WSC Artist Petit Corona",
+   "pack_size": 5,
+   "last_eur": 17.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff WSC Late Hour Churchill (coffret)",
+   "pack_size": 20,
+   "last_eur": 34.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff WSC Late Hour Churchill EU",
+   "pack_size": 4,
+   "last_eur": 34.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff WSC Late Hour Robusto (coffret)",
+   "pack_size": 20,
+   "last_eur": 31.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff WSC Late Hour Robusto EU",
+   "pack_size": 4,
+   "last_eur": 31.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff WSC Late Hour Toro (coffret)",
+   "pack_size": 20,
+   "last_eur": 36.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff WSC LE 2025",
+   "pack_size": 10,
+   "last_eur": 49.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff WSC Statesman Robusto",
+   "pack_size": 20,
+   "last_eur": 28.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff WSC Statesman Robusto",
+   "pack_size": 4,
+   "last_eur": 28.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff WSC The Raconteur Petit Panetela",
+   "pack_size": 5,
+   "last_eur": 10.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff WSC Toro",
+   "pack_size": 20,
+   "last_eur": 32.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff WSC Toro",
+   "pack_size": 4,
+   "last_eur": 32.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Yamasa Piramides",
+   "pack_size": 12,
+   "last_eur": 32.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Yamasa Robusto EU",
+   "pack_size": 12,
+   "last_eur": 26.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Yamasa Robusto EU",
+   "pack_size": 4,
+   "last_eur": 26.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Yamasa Toro",
+   "pack_size": 12,
+   "last_eur": 30.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Yamasa Toro",
+   "pack_size": 4,
+   "last_eur": 30.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Year of the Dragon (coffret)",
+   "pack_size": 10,
+   "last_eur": 70.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Year of the Horse (coffret)",
+   "pack_size": 10,
+   "last_eur": 65.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Year of the Ox (coffret)",
+   "pack_size": 10,
+   "last_eur": 65.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Year of the Rabbit 2023 (Coffret)",
+   "pack_size": 10,
+   "last_eur": 65.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Year of the Rat (Coffret)",
+   "pack_size": 10,
+   "last_eur": 65.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Year of the Sheep (coffret)",
+   "pack_size": 10,
+   "last_eur": 62.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Year of the Snake (coffret)",
+   "pack_size": 10,
+   "last_eur": 62.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Year of the Tiger (coffret)",
+   "pack_size": 10,
+   "last_eur": 65.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Davidoff Year of the Tiger (coffret)",
+   "pack_size": 88,
+   "last_eur": 85.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Devil Crab (Coffret)",
+   "pack_size": 20,
+   "last_eur": 16.0,
+   "last_seen": "2026-11-01"
   },
   {
    "label": "Don Pepin Garcia Series JJ, 20th anniversary (Coffret)",
@@ -1427,12 +2921,6 @@
    "pack_size": 20,
    "last_eur": 19.0,
    "last_seen": "2026-01-01"
-  },
-  {
-   "label": "Edito Allegro Churchill",
-   "pack_size": 1,
-   "last_eur": 18.0,
-   "last_seen": "2026-09-01"
   },
   {
    "label": "EIROA 51 CBT  50 x 10",
@@ -1519,10 +3007,22 @@
    "last_seen": "2026-06-01"
   },
   {
+   "label": "Endure Robusto 5 x 50 by E.P. Carrillo",
+   "pack_size": 20,
+   "last_eur": 28.0,
+   "last_seen": "2026-11-01"
+  },
+  {
    "label": "Endure Toro 6 x 52",
    "pack_size": 20,
    "last_eur": 32.0,
    "last_seen": "2026-06-01"
+  },
+  {
+   "label": "Endure Toro 6 x 52 by E.P. Carrillo",
+   "pack_size": 20,
+   "last_eur": 32.0,
+   "last_seen": "2026-11-01"
   },
   {
    "label": "Fagot Churchill",
@@ -1541,6 +3041,18 @@
    "pack_size": 20,
    "last_eur": 4.5,
    "last_seen": "2026-01-01"
+  },
+  {
+   "label": "Fagot Perfecto n°3",
+   "pack_size": 20,
+   "last_eur": 12.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Fagot Perfecto n°4",
+   "pack_size": 20,
+   "last_eur": 12.0,
+   "last_seen": "2026-11-01"
   },
   {
    "label": "Fagot Robusto n°1",
@@ -1583,6 +3095,42 @@
    "pack_size": 10,
    "last_eur": 21.5,
    "last_seen": "2026-09-01"
+  },
+  {
+   "label": "Guri Long Gun Connecticut",
+   "pack_size": 30,
+   "last_eur": 15.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Guri Long Gun Habano Ecuador",
+   "pack_size": 30,
+   "last_eur": 15.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Guri Long Gun Maduro San Andreas",
+   "pack_size": 30,
+   "last_eur": 16.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Guri ShotGun Connecticut",
+   "pack_size": 50,
+   "last_eur": 13.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Guri ShotGun Habano Ecuador",
+   "pack_size": 50,
+   "last_eur": 13.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Guri ShotGun Maduro San Andreas",
+   "pack_size": 50,
+   "last_eur": 14.0,
+   "last_seen": "2026-11-01"
   },
   {
    "label": "Guri Sumo Hakuho Cundas",
@@ -1921,16 +3469,16 @@
    "last_seen": "2026-06-01"
   },
   {
+   "label": "Meerapfel Cigar Création Liberté",
+   "pack_size": 2,
+   "last_eur": 130.0,
+   "last_seen": "2026-11-01"
+  },
+  {
    "label": "MERCHANT GORGO",
    "pack_size": 20,
    "last_eur": 16.5,
    "last_seen": "2026-06-01"
-  },
-  {
-   "label": "Montecristo Fragata (T.R.)",
-   "pack_size": 20,
-   "last_eur": 15.5,
-   "last_seen": "2026-09-01"
   },
   {
    "label": "Montecristo n°3 (5 étuis de 3)",
@@ -1969,6 +3517,12 @@
    "last_seen": "2026-09-01"
   },
   {
+   "label": "My Fahter Blue Robusto",
+   "pack_size": 20,
+   "last_eur": 18.8,
+   "last_seen": "2026-11-01"
+  },
+  {
    "label": "New World Dorado Gordito, (coffret)",
    "pack_size": 10,
    "last_eur": 20.0,
@@ -1985,6 +3539,12 @@
    "pack_size": 25,
    "last_eur": 14.5,
    "last_seen": "2026-01-01"
+  },
+  {
+   "label": "Nicarao Piramide (coffret)",
+   "pack_size": 20,
+   "last_eur": 14.4,
+   "last_seen": "2026-11-01"
   },
   {
    "label": "Oliva Serie O Corona 6x46, (Coffret)",
@@ -2041,6 +3601,12 @@
    "last_seen": "2026-06-01"
   },
   {
+   "label": "Padron Anniversario 1964 Numéro 4",
+   "pack_size": 20,
+   "last_eur": 55.0,
+   "last_seen": "2026-11-01"
+  },
+  {
    "label": "Pasencia YT",
    "pack_size": 8,
    "last_eur": 2.5,
@@ -2060,9 +3626,21 @@
   },
   {
    "label": "Plasencia Reserva Original Botte SC",
+   "pack_size": 20,
+   "last_eur": 4.7,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Plasencia Reserva Original Botte SC",
    "pack_size": 10,
    "last_eur": 4.7,
    "last_seen": "2026-06-01"
+  },
+  {
+   "label": "Plasencia Reserva Original Short Corona",
+   "pack_size": 20,
+   "last_eur": 15.0,
+   "last_seen": "2026-11-01"
   },
   {
    "label": "Plasencia Reserva Original Short Corona",
@@ -2087,6 +3665,30 @@
    "pack_size": 8,
    "last_eur": 43.0,
    "last_seen": "2026-01-01"
+  },
+  {
+   "label": "Primeros by Davidoff Dominicain",
+   "pack_size": 20,
+   "last_eur": 7.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Primeros by Davidoff Dominicana Maduro",
+   "pack_size": 6,
+   "last_eur": 7.5,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Primeros by Davidoff Escurio",
+   "pack_size": 6,
+   "last_eur": 4.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Primeros by Davidoff Nicaragua Maduro",
+   "pack_size": 6,
+   "last_eur": 7.5,
+   "last_seen": "2026-11-01"
   },
   {
    "label": "Quesada 50th Anniversary Toro Prensado (coffret)",
@@ -2135,6 +3737,12 @@
    "pack_size": 5,
    "last_eur": 8.1,
    "last_seen": "2026-01-01"
+  },
+  {
+   "label": "SAGA Short Tales Tomo III Petit Corona",
+   "pack_size": 5,
+   "last_eur": 13.3,
+   "last_seen": "2026-11-01"
   },
   {
    "label": "Schizo Hercule 70 x 7",
@@ -2333,6 +3941,90 @@
    "pack_size": 25,
    "last_eur": 9.6,
    "last_seen": "2026-01-01"
+  },
+  {
+   "label": "Zino Gordo (coffret)",
+   "pack_size": 25,
+   "last_eur": 9.9,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Zino Half Corona",
+   "pack_size": 5,
+   "last_eur": 5.9,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Zino Half Corona (fagot)",
+   "pack_size": 25,
+   "last_eur": 5.9,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Zino Honduras Half Corona",
+   "pack_size": 5,
+   "last_eur": 5.9,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Zino Honduras Half Corona (coffret)",
+   "pack_size": 25,
+   "last_eur": 5.9,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Zino Honduras Robusto",
+   "pack_size": 5,
+   "last_eur": 8.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Zino Honduras Robusto (coffret)",
+   "pack_size": 25,
+   "last_eur": 8.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Zino Honduras Toro",
+   "pack_size": 5,
+   "last_eur": 9.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Zino Honduras Toro (coffret)",
+   "pack_size": 25,
+   "last_eur": 9.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Zino Robusto",
+   "pack_size": 5,
+   "last_eur": 8.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Zino Robusto (coffret)",
+   "pack_size": 25,
+   "last_eur": 8.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Zino Short Torpedo (coffret)",
+   "pack_size": 25,
+   "last_eur": 6.9,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Zino Toro",
+   "pack_size": 5,
+   "last_eur": 9.0,
+   "last_seen": "2026-11-01"
+  },
+  {
+   "label": "Zino Toro (coffret)",
+   "pack_size": 25,
+   "last_eur": 9.0,
+   "last_seen": "2026-11-01"
   }
  ],
  "source": "Douane française — nomenclature mensuelle des prix des tabacs"

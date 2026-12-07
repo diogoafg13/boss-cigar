@@ -1,9 +1,9 @@
 {
- "fr_edition": "Arrêté du 29 septembre 2026, applicable au 1er novembre 2026",
+ "fr_edition": "Arrêté du 25 novembre 2026, applicable au 1er janvier 2027",
  "es_fetched": "2026-11-02",
- "n": 374,
- "median_diff_pct": -25.9,
- "es_cheaper": 353,
+ "n": 303,
+ "median_diff_pct": -26.4,
+ "es_cheaper": 289,
  "rows": [
   {
    "label": "Adrian Magnus 1808 Robusto",
@@ -150,51 +150,6 @@
    "diff_pct": -38.2
   },
   {
-   "label": "Arturo Fuente Canones",
-   "fr_label": "Arturo Fuente Canones",
-   "es_label": "Arturo Fuente Cañones",
-   "brand": "Arturo Fuente",
-   "fr": 26.0,
-   "es": 9.7,
-   "diff_pct": -62.7
-  },
-  {
-   "label": "Arturo Fuente Château Fuente",
-   "fr_label": "Arturo Fuente Château Fuente",
-   "es_label": "Arturo Fuente Chateau Fuente",
-   "brand": "Arturo Fuente",
-   "fr": 16.0,
-   "es": 6.3,
-   "diff_pct": -60.6
-  },
-  {
-   "label": "Arturo Fuente Cubanitos",
-   "fr_label": "Arturo Fuente Cubanitos",
-   "es_label": "Arturo Fuente Cubanitos",
-   "brand": "Arturo Fuente",
-   "fr": 6.0,
-   "es": 2.0,
-   "diff_pct": -66.7
-  },
-  {
-   "label": "Arturo Fuente don Carlos Eye of the Bull",
-   "fr_label": "Arturo Fuente don Carlos Eye of the Bull",
-   "es_label": "Arturo Fuente Don Carlos Eye of the Bull",
-   "brand": "Arturo Fuente",
-   "fr": 35.0,
-   "es": 29.5,
-   "diff_pct": -15.7
-  },
-  {
-   "label": "Arturo Fuente Don Carlos Personal Réserve",
-   "fr_label": "Arturo Fuente Don Carlos Personal Réserve",
-   "es_label": "Arturo Fuente Don Carlos Personal Reserve",
-   "brand": "Arturo Fuente",
-   "fr": 52.0,
-   "es": 34.9,
-   "diff_pct": -32.9
-  },
-  {
    "label": "Arturo Fuente Emperador 7x52",
    "fr_label": "Arturo Fuente Emperador (7 x 52)",
    "es_label": "Arturo Fuente Emperador 7x52",
@@ -204,33 +159,6 @@
    "diff_pct": -26.4
   },
   {
-   "label": "Arturo Fuente exquisitos",
-   "fr_label": "Arturo Fuente exquisitos",
-   "es_label": "Arturo Fuente Exquisitos",
-   "brand": "Arturo Fuente",
-   "fr": 6.9,
-   "es": 2.6,
-   "diff_pct": -62.3
-  },
-  {
-   "label": "Arturo Fuente Hemingway Best Seller",
-   "fr_label": "Arturo Fuente Hemingway Best Seller",
-   "es_label": "Arturo Fuente Hemingway Best Seller",
-   "brand": "Arturo Fuente",
-   "fr": 22.5,
-   "es": 15.8,
-   "diff_pct": -29.8
-  },
-  {
-   "label": "Arturo Fuente Hemingway Classic",
-   "fr_label": "Arturo Fuente Hemingway Classic",
-   "es_label": "Arturo Fuente Hemingway Classic",
-   "brand": "Arturo Fuente",
-   "fr": 28.0,
-   "es": 11.3,
-   "diff_pct": -59.6
-  },
-  {
    "label": "Arturo Fuente Hemingway Short Story 4x49",
    "fr_label": "Arturo Fuente Hemingway Short Story (4 x 49)",
    "es_label": "Arturo Fuente Hemingway Short Story 4x49",
@@ -238,87 +166,6 @@
    "fr": 16.0,
    "es": 13.3,
    "diff_pct": -16.9
-  },
-  {
-   "label": "Arturo Fuente Hemingway short-story",
-   "fr_label": "Arturo Fuente Hemingway short-story",
-   "es_label": "Arturo Fuente Hemingway Short Story",
-   "brand": "Arturo Fuente",
-   "fr": 16.0,
-   "es": 7.1,
-   "diff_pct": -55.6
-  },
-  {
-   "label": "Arturo Fuente Hemingway Signature",
-   "fr_label": "Arturo Fuente Hemingway Signature",
-   "es_label": "Arturo Fuente Hemingway Signature",
-   "brand": "Arturo Fuente",
-   "fr": 24.0,
-   "es": 10.1,
-   "diff_pct": -57.9
-  },
-  {
-   "label": "Arturo Fuente Opus X Belicoso XXX",
-   "fr_label": "Arturo Fuente Opus X Belicoso XXX",
-   "es_label": "Arturo Fuente Opus X Belicoso XXX",
-   "brand": "Arturo Fuente",
-   "fr": 43.0,
-   "es": 36.7,
-   "diff_pct": -14.7
-  },
-  {
-   "label": "Arturo Fuente Opus X Double-Corona",
-   "fr_label": "Arturo Fuente Opus X Double-Corona",
-   "es_label": "Arturo Fuente Opus X Double Corona",
-   "brand": "Arturo Fuente",
-   "fr": 69.0,
-   "es": 27.6,
-   "diff_pct": -60.0
-  },
-  {
-   "label": "Arturo Fuente opus X Fuente Fuente",
-   "fr_label": "Arturo Fuente opus X Fuente Fuente",
-   "es_label": "Arturo Fuente Opus X Fuente Fuente",
-   "brand": "Arturo Fuente",
-   "fr": 46.0,
-   "es": 37.6,
-   "diff_pct": -18.3
-  },
-  {
-   "label": "Arturo Fuente Opus X Magnum O",
-   "fr_label": "Arturo Fuente Opus X Magnum O",
-   "es_label": "Arturo Fuente Opus X Magnum O",
-   "brand": "Arturo Fuente",
-   "fr": 59.0,
-   "es": 51.9,
-   "diff_pct": -12.0
-  },
-  {
-   "label": "Arturo Fuente Opus X Pussy Cats",
-   "fr_label": "Arturo Fuente Opus X Pussy Cats",
-   "es_label": "Arturo Fuente Opus X Pussy Cats",
-   "brand": "Arturo Fuente",
-   "fr": 42.0,
-   "es": 36.1,
-   "diff_pct": -14.0
-  },
-  {
-   "label": "Arturo Fuente Opus X robusto",
-   "fr_label": "Arturo Fuente Opus X robusto",
-   "es_label": "Arturo Fuente Opus X Robusto",
-   "brand": "Arturo Fuente",
-   "fr": 55.0,
-   "es": 43.4,
-   "diff_pct": -21.1
-  },
-  {
-   "label": "Arturo Fuente Rainforest Delight",
-   "fr_label": "Arturo Fuente Rainforest Delight",
-   "es_label": "Arturo Fuente Rainforest Delight",
-   "brand": "Arturo Fuente",
-   "fr": 7.5,
-   "es": 5.3,
-   "diff_pct": -29.3
   },
   {
    "label": "Ashton Vsg Wizard",
@@ -366,46 +213,10 @@
    "diff_pct": -24.6
   },
   {
-   "label": "Avo Expresivo Churchill",
-   "fr_label": "Avo Expresivo Churchill (coffret)",
-   "es_label": "Avo Expresivo Churchill",
-   "brand": "AVO",
-   "fr": 17.0,
-   "es": 13.6,
-   "diff_pct": -20.0
-  },
-  {
-   "label": "Avo Expresivo Robusto",
-   "fr_label": "Avo Expresivo Robusto (coffret)",
-   "es_label": "Avo Expresivo Robusto",
-   "brand": "AVO",
-   "fr": 16.0,
-   "es": 12.6,
-   "diff_pct": -21.3
-  },
-  {
-   "label": "Avo Expresivo Toro",
-   "fr_label": "Avo Expresivo Toro (coffret)",
-   "es_label": "Avo Expresivo Toro",
-   "brand": "AVO",
-   "fr": 17.5,
-   "es": 14.0,
-   "diff_pct": -20.0
-  },
-  {
-   "label": "Avo Heritage Robusto",
-   "fr_label": "Avo Heritage Robusto (coffret)",
-   "es_label": "Avo Heritage Robusto",
-   "brand": "AVO",
-   "fr": 14.5,
-   "es": 10.5,
-   "diff_pct": -27.6
-  },
-  {
    "label": "Bolivar Belicosos Finos",
    "fr_label": "Bolivar Belicosos Finos",
    "es_label": "Bolivar Belicosos Finos",
-   "brand": "Bolívar",
+   "brand": "Bolivar",
    "fr": 22.3,
    "es": 18.2,
    "diff_pct": -18.4
@@ -414,7 +225,7 @@
    "label": "Bolivar Petit Coronas",
    "fr_label": "Bolivar Petit Coronas",
    "es_label": "Bolivar Petit Coronas",
-   "brand": "Bolívar",
+   "brand": "Bolivar",
    "fr": 13.5,
    "es": 10.6,
    "diff_pct": -21.5
@@ -423,46 +234,10 @@
    "label": "Bolivar Royal Coronas",
    "fr_label": "Bolivar Royal Coronas",
    "es_label": "Bolivar Royal Coronas",
-   "brand": "Bolívar",
+   "brand": "Bolivar",
    "fr": 19.2,
    "es": 19.6,
    "diff_pct": 2.1
-  },
-  {
-   "label": "Camacho Connecticut Robusto",
-   "fr_label": "Camacho Connecticut Robusto (coffret)",
-   "es_label": "Camacho Connecticut Robusto",
-   "brand": "Camacho",
-   "fr": 14.0,
-   "es": 8.2,
-   "diff_pct": -41.4
-  },
-  {
-   "label": "Camacho Ecuador Robusto",
-   "fr_label": "Camacho Ecuador Robusto (coffret)",
-   "es_label": "Camacho Ecuador Robusto",
-   "brand": "Camacho",
-   "fr": 14.0,
-   "es": 5.9,
-   "diff_pct": -57.9
-  },
-  {
-   "label": "Camacho Nicaragua Gran Churchill",
-   "fr_label": "Camacho Nicaragua Gran Churchill (coffret)",
-   "es_label": "Camacho Nicaragua Gran Churchill",
-   "brand": "Camacho",
-   "fr": 14.0,
-   "es": 10.5,
-   "diff_pct": -25.0
-  },
-  {
-   "label": "Camacho Nicaragua Robusto",
-   "fr_label": "Camacho Nicaragua Robusto (coffret)",
-   "es_label": "Camacho Nicaragua Robusto",
-   "brand": "Camacho",
-   "fr": 10.0,
-   "es": 8.2,
-   "diff_pct": -18.0
   },
   {
    "label": "Canalenos Extra",
@@ -897,78 +672,6 @@
    "diff_pct": -58.3
   },
   {
-   "label": "Davidoff Aniversario Entreacto",
-   "fr_label": "Davidoff Aniversario Entreacto",
-   "es_label": "Davidoff Aniversario Entreacto",
-   "brand": "Davidoff",
-   "fr": 15.0,
-   "es": 11.5,
-   "diff_pct": -23.3
-  },
-  {
-   "label": "Davidoff Aniversario N°1 LE 2023",
-   "fr_label": "Davidoff Aniversario N°1 LE 2023",
-   "es_label": "Davidoff Aniversario Nº 1 LE 2023",
-   "brand": "Davidoff",
-   "fr": 69.0,
-   "es": 60.0,
-   "diff_pct": -13.0
-  },
-  {
-   "label": "Davidoff Aniversario N°3 Tubos",
-   "fr_label": "Davidoff Aniversario N°3 Tubos",
-   "es_label": "Davidoff Aniversario Nº 3 Tubos",
-   "brand": "Davidoff",
-   "fr": 34.5,
-   "es": 17.5,
-   "diff_pct": -49.3
-  },
-  {
-   "label": "Davidoff Aniversario Nº 3",
-   "fr_label": "Davidoff Aniversario N°3 (coffret)",
-   "es_label": "Davidoff Aniversario Nº 3",
-   "brand": "Davidoff",
-   "fr": 32.5,
-   "es": 26.0,
-   "diff_pct": -20.0
-  },
-  {
-   "label": "Davidoff Aniversario Short Perfecto",
-   "fr_label": "Davidoff Aniversario Short Perfecto (coffret)",
-   "es_label": "Davidoff Aniversario Short Perfecto",
-   "brand": "Davidoff",
-   "fr": 25.5,
-   "es": 20.2,
-   "diff_pct": -20.8
-  },
-  {
-   "label": "Davidoff Aniversario Special R",
-   "fr_label": "Davidoff Aniversario Special R",
-   "es_label": "Davidoff Aniversario Special R",
-   "brand": "Davidoff",
-   "fr": 28.0,
-   "es": 22.5,
-   "diff_pct": -19.6
-  },
-  {
-   "label": "Davidoff Aniversario Special R Tubos",
-   "fr_label": "Davidoff Aniversario Special R Tubos",
-   "es_label": "Davidoff Aniversario Special R Tubos",
-   "brand": "Davidoff",
-   "fr": 30.0,
-   "es": 23.5,
-   "diff_pct": -21.7
-  },
-  {
-   "label": "Davidoff Aniversario Special T",
-   "fr_label": "Davidoff Aniversario Special T",
-   "es_label": "Davidoff Aniversario Special T",
-   "brand": "Davidoff",
-   "fr": 33.0,
-   "es": 26.8,
-   "diff_pct": -18.8
-  },
-  {
    "label": "Davidoff demi tasse",
    "fr_label": "Davidoff demi tasse",
    "es_label": "Davidoff Demi Tasse",
@@ -978,325 +681,10 @@
    "diff_pct": -20.0
   },
   {
-   "label": "Davidoff Dominicana Short Robusto",
-   "fr_label": "Davidoff Dominicana Short Robusto (Coffret)",
-   "es_label": "Davidoff Dominicana Short Robusto",
-   "brand": "Davidoff",
-   "fr": 27.0,
-   "es": 13.5,
-   "diff_pct": -50.0
-  },
-  {
-   "label": "Davidoff Escurio Gran Perfecto",
-   "fr_label": "Davidoff Escurio Gran Perfecto",
-   "es_label": "Davidoff Escurio Gran Perfecto",
-   "brand": "Davidoff",
-   "fr": 25.0,
-   "es": 12.2,
-   "diff_pct": -51.2
-  },
-  {
-   "label": "Davidoff Escurio Gran Toro",
-   "fr_label": "Davidoff Escurio Gran Toro",
-   "es_label": "Davidoff Escurio Gran Toro",
-   "brand": "Davidoff",
-   "fr": 27.5,
-   "es": 14.2,
-   "diff_pct": -48.4
-  },
-  {
-   "label": "Davidoff Escurio Petit Robusto",
-   "fr_label": "Davidoff Escurio Petit Robusto",
-   "es_label": "Davidoff Escurio Petit Robusto",
-   "brand": "Davidoff",
-   "fr": 16.5,
-   "es": 10.8,
-   "diff_pct": -34.5
-  },
-  {
-   "label": "Davidoff Escurio Robusto",
-   "fr_label": "Davidoff Escurio Robusto (coffret)",
-   "es_label": "Davidoff Escurio Robusto",
-   "brand": "Davidoff",
-   "fr": 23.5,
-   "es": 16.2,
-   "diff_pct": -31.1
-  },
-  {
-   "label": "Davidoff Escurio Robusto Tubos",
-   "fr_label": "Davidoff Escurio Robusto Tubos",
-   "es_label": "Davidoff Escurio Robusto Tubos",
-   "brand": "Davidoff",
-   "fr": 25.5,
-   "es": 12.5,
-   "diff_pct": -51.0
-  },
-  {
-   "label": "Davidoff Grand Cru Diademas Finas LE 2024",
-   "fr_label": "Davidoff Grand Cru Diademas Finas LE 2024",
-   "es_label": "Davidoff Grand Cru Diademas Finas Le 2024",
-   "brand": "Davidoff",
-   "fr": 59.0,
-   "es": 57.0,
-   "diff_pct": -3.4
-  },
-  {
-   "label": "Davidoff Grand cru n °2",
-   "fr_label": "Davidoff Grand cru n °2",
-   "es_label": "Davidoff Grand Cru Nº 2",
-   "brand": "Davidoff",
-   "fr": 22.0,
-   "es": 11.5,
-   "diff_pct": -47.7
-  },
-  {
-   "label": "Davidoff Grand cru n °5",
-   "fr_label": "Davidoff Grand cru n °5",
-   "es_label": "Davidoff Grand Cru Nº 5",
-   "brand": "Davidoff",
-   "fr": 15.5,
-   "es": 12.5,
-   "diff_pct": -19.4
-  },
-  {
-   "label": "Davidoff Grand Cru Robusto",
-   "fr_label": "Davidoff Grand Cru Robusto",
-   "es_label": "Davidoff Grand Cru Robusto",
-   "brand": "Davidoff",
-   "fr": 25.0,
-   "es": 18.9,
-   "diff_pct": -24.4
-  },
-  {
-   "label": "Davidoff Grand Cru Toro",
-   "fr_label": "Davidoff Grand Cru Toro",
-   "es_label": "Davidoff Grand Cru Toro",
-   "brand": "Davidoff",
-   "fr": 29.0,
-   "es": 22.9,
-   "diff_pct": -21.0
-  },
-  {
-   "label": "Davidoff Maduro Robusto",
-   "fr_label": "Davidoff Maduro Robusto",
-   "es_label": "Davidoff Maduro Robusto",
-   "brand": "Davidoff",
-   "fr": 55.0,
-   "es": 50.0,
-   "diff_pct": -9.1
-  },
-  {
-   "label": "Davidoff Maduro Toro",
-   "fr_label": "Davidoff Maduro Toro",
-   "es_label": "Davidoff Maduro Toro",
-   "brand": "Davidoff",
-   "fr": 60.0,
-   "es": 54.0,
-   "diff_pct": -10.0
-  },
-  {
-   "label": "Davidoff Nicaragua Diadema",
-   "fr_label": "Davidoff Nicaragua Diadema",
-   "es_label": "Davidoff Nicaragua Diadema",
-   "brand": "Davidoff",
-   "fr": 30.0,
-   "es": 19.25,
-   "diff_pct": -35.8
-  },
-  {
-   "label": "Davidoff Nicaragua Robusto",
-   "fr_label": "Davidoff Nicaragua Robusto",
-   "es_label": "Davidoff Nicaragua Robusto",
-   "brand": "Davidoff",
-   "fr": 23.5,
-   "es": 18.8,
-   "diff_pct": -20.0
-  },
-  {
-   "label": "Davidoff Nicaragua Robusto Tubos",
-   "fr_label": "Davidoff Nicaragua Robusto Tubos",
-   "es_label": "Davidoff Nicaragua Robusto Tubos",
-   "brand": "Davidoff",
-   "fr": 25.5,
-   "es": 19.8,
-   "diff_pct": -22.4
-  },
-  {
-   "label": "Davidoff Nicaragua Short Corona",
-   "fr_label": "Davidoff Nicaragua Short Corona (coffret)",
-   "es_label": "Davidoff Nicaragua Short Corona",
-   "brand": "Davidoff",
-   "fr": 16.5,
-   "es": 7.5,
-   "diff_pct": -54.5
-  },
-  {
-   "label": "Davidoff Nicaragua Toro",
-   "fr_label": "Davidoff Nicaragua Toro (coffret)",
-   "es_label": "Davidoff Nicaragua Toro",
-   "brand": "Davidoff",
-   "fr": 28.0,
-   "es": 14.2,
-   "diff_pct": -49.3
-  },
-  {
-   "label": "Davidoff Oro Blanco",
-   "fr_label": "Davidoff Oro Blanco (coffret)",
-   "es_label": "Davidoff Oro Blanco",
-   "brand": "Davidoff",
-   "fr": 600.0,
-   "es": 600.0,
-   "diff_pct": 0.0
-  },
-  {
-   "label": "Davidoff Oro Blanco 111 years",
-   "fr_label": "Davidoff Oro Blanco 111 years",
-   "es_label": "Davidoff Oro Blanco 111 Years",
-   "brand": "Davidoff",
-   "fr": 750.0,
-   "es": 750.0,
-   "diff_pct": 0.0
-  },
-  {
-   "label": "Davidoff Primeros",
-   "fr_label": "Davidoff Primeros",
-   "es_label": "Davidoff Primeros",
-   "brand": "Davidoff",
-   "fr": 7.5,
-   "es": 5.0,
-   "diff_pct": -33.3
-  },
-  {
-   "label": "Davidoff Puro Dominicano Corona Larga",
-   "fr_label": "Davidoff Puro Dominicano Corona Larga (coffret)",
-   "es_label": "Davidoff Puro Dominicano Corona Larga",
-   "brand": "Davidoff",
-   "fr": 23.0,
-   "es": 18.3,
-   "diff_pct": -20.4
-  },
-  {
-   "label": "Davidoff Puro Dominicano Perfecto",
-   "fr_label": "Davidoff Puro Dominicano Perfecto (coffret)",
-   "es_label": "Davidoff Puro Dominicano Perfecto",
-   "brand": "Davidoff",
-   "fr": 25.0,
-   "es": 19.7,
-   "diff_pct": -21.2
-  },
-  {
-   "label": "Davidoff Puro Dominicano Short Robusto",
-   "fr_label": "Davidoff Puro Dominicano Short Robusto (coffret)",
-   "es_label": "Davidoff Puro Dominicano Short Robusto",
-   "brand": "Davidoff",
-   "fr": 20.0,
-   "es": 15.5,
-   "diff_pct": -22.5
-  },
-  {
-   "label": "Davidoff Royal Release Robusto",
-   "fr_label": "Davidoff Royal Release Robusto (coffret)",
-   "es_label": "Davidoff Royal Release Robusto",
-   "brand": "Davidoff",
-   "fr": 120.0,
-   "es": 120.0,
-   "diff_pct": 0.0
-  },
-  {
-   "label": "Davidoff Royal Release Salomones",
-   "fr_label": "Davidoff Royal Release Salomones",
-   "es_label": "Davidoff Royal Release Salomones",
-   "brand": "Davidoff",
-   "fr": 150.0,
-   "es": 150.0,
-   "diff_pct": 0.0
-  },
-  {
-   "label": "Davidoff Signature 1000",
-   "fr_label": "Davidoff Signature 1000 (coffret)",
-   "es_label": "Davidoff Signature 1000",
-   "brand": "Davidoff",
-   "fr": 13.5,
-   "es": 11.0,
-   "diff_pct": -18.5
-  },
-  {
-   "label": "Davidoff Signature 2000 Tubos",
-   "fr_label": "Davidoff Signature 2000 Tubos",
-   "es_label": "Davidoff Signature 2000 Tubos",
-   "brand": "Davidoff",
-   "fr": 20.0,
-   "es": 15.4,
-   "diff_pct": -23.0
-  },
-  {
-   "label": "Davidoff Signature 6000",
-   "fr_label": "Davidoff Signature 6000 (coffret)",
-   "es_label": "Davidoff Signature 6000",
-   "brand": "Davidoff",
-   "fr": 22.5,
-   "es": 17.9,
-   "diff_pct": -20.4
-  },
-  {
-   "label": "Davidoff Signature N°2",
-   "fr_label": "Davidoff Signature N°2",
-   "es_label": "Davidoff Signature Nº 2",
-   "brand": "Davidoff",
-   "fr": 21.0,
-   "es": 21.0,
-   "diff_pct": 0.0
-  },
-  {
-   "label": "Davidoff Signature N°2 Tubos",
-   "fr_label": "Davidoff Signature N°2 Tubos",
-   "es_label": "Davidoff Signature Nº 2 Tubos",
-   "brand": "Davidoff",
-   "fr": 23.0,
-   "es": 22.0,
-   "diff_pct": -4.3
-  },
-  {
-   "label": "Davidoff Yamasa Toro",
-   "fr_label": "Davidoff Yamasa Toro",
-   "es_label": "Davidoff Yamasa Toro",
-   "brand": "Davidoff",
-   "fr": 30.0,
-   "es": 22.4,
-   "diff_pct": -25.3
-  },
-  {
-   "label": "Davidoff Year of the Dragon",
-   "fr_label": "Davidoff Year of the Dragon (coffret)",
-   "es_label": "Davidoff Year of the Dragon",
-   "brand": "Davidoff",
-   "fr": 70.0,
-   "es": 52.0,
-   "diff_pct": -25.7
-  },
-  {
-   "label": "Davidoff Year of the Horse",
-   "fr_label": "Davidoff Year of the Horse (coffret)",
-   "es_label": "Davidoff Year of the Horse",
-   "brand": "Davidoff",
-   "fr": 65.0,
-   "es": 65.0,
-   "diff_pct": 0.0
-  },
-  {
-   "label": "Davidoff Year Of The Snake",
-   "fr_label": "Davidoff Year of the Snake (coffret)",
-   "es_label": "Davidoff Year Of The Snake",
-   "brand": "Davidoff",
-   "fr": 62.0,
-   "es": 62.0,
-   "diff_pct": 0.0
-  },
-  {
    "label": "Diplomaticos n°2",
    "fr_label": "Diplomaticos n°2",
    "es_label": "Diplomáticos Nº 2",
-   "brand": "Diplomaticos",
+   "brand": "Diplomáticos",
    "fr": 18.4,
    "es": 20.6,
    "diff_pct": 12.0
@@ -1638,7 +1026,7 @@
    "label": "H.Upmann Connoisseur n°1",
    "fr_label": "H.Upmann Connoisseur n°1",
    "es_label": "H.Upmann Connoisseur Nº 1",
-   "brand": "H. Upmann",
+   "brand": "H.Upmann",
    "fr": 19.8,
    "es": 17.1,
    "diff_pct": -13.6
@@ -1647,7 +1035,7 @@
    "label": "H.Upmann Connossieur N°2",
    "fr_label": "H.Upmann Connossieur N°2",
    "es_label": "H.Upmann Connossieur No.2",
-   "brand": "H. Upmann",
+   "brand": "H.Upmann",
    "fr": 22.6,
    "es": 20.1,
    "diff_pct": -11.1
@@ -1656,7 +1044,7 @@
    "label": "H.Upmann Epicures",
    "fr_label": "H.Upmann Epicures",
    "es_label": "H.Upmann Epicures",
-   "brand": "H. Upmann",
+   "brand": "H.Upmann",
    "fr": 8.0,
    "es": 5.4,
    "diff_pct": -32.5
@@ -1665,7 +1053,7 @@
    "label": "H.Upmann Magnum 46",
    "fr_label": "H.Upmann Magnum 46",
    "es_label": "H.Upmann Magnum 46",
-   "brand": "H. Upmann",
+   "brand": "H.Upmann",
    "fr": 23.0,
    "es": 19.0,
    "diff_pct": -17.4
@@ -1674,7 +1062,7 @@
    "label": "H.Upmann Magnum 46 Tubo",
    "fr_label": "H.Upmann Magnum 46 (tube - 5 étuis de 3)",
    "es_label": "H.Upmann Magnum 46 Tubo",
-   "brand": "H. Upmann",
+   "brand": "H.Upmann",
    "fr": 26.7,
    "es": 19.7,
    "diff_pct": -26.2
@@ -1683,7 +1071,7 @@
    "label": "H.Upmann Magnum 50",
    "fr_label": "H.Upmann Magnum 50",
    "es_label": "H.Upmann Magnum 50",
-   "brand": "H. Upmann",
+   "brand": "H.Upmann",
    "fr": 27.2,
    "es": 23.1,
    "diff_pct": -15.1
@@ -1692,7 +1080,7 @@
    "label": "H.Upmann Magnum 50 Tubo",
    "fr_label": "H.Upmann Magnum 50 (tube - 5 étuis de 3)",
    "es_label": "H.Upmann Magnum 50 Tubo",
-   "brand": "H. Upmann",
+   "brand": "H.Upmann",
    "fr": 31.2,
    "es": 23.8,
    "diff_pct": -23.7
@@ -1701,7 +1089,7 @@
    "label": "H.Upmann Magnum 54",
    "fr_label": "H.Upmann Magnum 54",
    "es_label": "H.Upmann Magnum 54",
-   "brand": "H. Upmann",
+   "brand": "H.Upmann",
    "fr": 23.6,
    "es": 20.5,
    "diff_pct": -13.1
@@ -1710,7 +1098,7 @@
    "label": "H.Upmann Magnum 54 T",
    "fr_label": "H.Upmann Magnum 54 (tube - 5 étuis de 3)",
    "es_label": "H.Upmann Magnum 54 T",
-   "brand": "H. Upmann",
+   "brand": "H.Upmann",
    "fr": 28.1,
    "es": 21.2,
    "diff_pct": -24.6
@@ -1719,7 +1107,7 @@
    "label": "H.Upmann Regalias",
    "fr_label": "H.Upmann Regalias",
    "es_label": "H.Upmann Regalias",
-   "brand": "H. Upmann",
+   "brand": "H.Upmann",
    "fr": 9.0,
    "es": 11.9,
    "diff_pct": 32.2
@@ -1728,7 +1116,7 @@
    "label": "H.Upmann Sir Winston",
    "fr_label": "H.Upmann Sir Winston",
    "es_label": "H.Upmann Sir Winston",
-   "brand": "H. Upmann",
+   "brand": "H.Upmann",
    "fr": 39.2,
    "es": 29.9,
    "diff_pct": -23.7
@@ -2430,7 +1818,7 @@
    "label": "Partagas Lusitanias",
    "fr_label": "Partagas Lusitanias",
    "es_label": "Partagas Lusitanias",
-   "brand": "Partagás",
+   "brand": "Partagas",
    "fr": 35.6,
    "es": 32.2,
    "diff_pct": -9.6
@@ -2439,7 +1827,7 @@
    "label": "Partagas Maduro N°1",
    "fr_label": "Partagas Maduro N°1",
    "es_label": "Partagas Maduro Nº 1",
-   "brand": "Partagás",
+   "brand": "Partagas",
    "fr": 25.7,
    "es": 23.0,
    "diff_pct": -10.5
@@ -2448,7 +1836,7 @@
    "label": "Partagas Maduro N°2",
    "fr_label": "Partagas Maduro N°2",
    "es_label": "Partagas Maduro nº 2",
-   "brand": "Partagás",
+   "brand": "Partagas",
    "fr": 26.4,
    "es": 23.2,
    "diff_pct": -12.1
@@ -2457,7 +1845,7 @@
    "label": "Partagás Cedros Año Chino",
    "fr_label": "Partagas Cedros (año chino)",
    "es_label": "Partagás Cedros Año Chino",
-   "brand": "Partagás",
+   "brand": "Partagas",
    "fr": 81.0,
    "es": 64.0,
    "diff_pct": -21.0
@@ -2560,15 +1948,6 @@
    "fr": 16.0,
    "es": 12.6,
    "diff_pct": -21.3
-  },
-  {
-   "label": "Plasencia Reserva Original Short Corona",
-   "fr_label": "Plasencia Reserva Original Short Corona",
-   "es_label": "Plasencia Reserva Original Short Corona",
-   "brand": "Plasencia",
-   "fr": 15.0,
-   "es": 9.9,
-   "diff_pct": -34.0
   },
   {
    "label": "Por Larranaga Galanes",
@@ -2769,6 +2148,15 @@
    "diff_pct": -2.2
   },
   {
+   "label": "Romeo y Julieta Grand Churchills",
+   "fr_label": "Romeo y Julieta Grand Churchills",
+   "es_label": "Romeo y Julieta Grand Churchills",
+   "brand": "Romeo y Julieta",
+   "fr": 572.0,
+   "es": 525.0,
+   "diff_pct": -8.2
+  },
+  {
    "label": "Romeo y Julieta Mille Fleurs",
    "fr_label": "Romeo y Julieta Mille Fleurs",
    "es_label": "Romeo y Julieta Mille Fleurs",
@@ -2850,6 +2238,15 @@
    "diff_pct": -26.7
   },
   {
+   "label": "Saga Golden Age YAMASA Limited Edition",
+   "fr_label": "Saga Golden Age YAMASA Limited Edition",
+   "es_label": "Saga Golden Age Yamasa Limited Edition",
+   "brand": "Saga",
+   "fr": 25.9,
+   "es": 19.5,
+   "diff_pct": -24.7
+  },
+  {
    "label": "Saint Luis Rey Regios",
    "fr_label": "Saint Luis Rey Regios",
    "es_label": "Saint Luis Rey Regios",
@@ -2862,7 +2259,7 @@
    "label": "San Cristobal de la Habana El Principe",
    "fr_label": "San Cristobal de la Habana El Principe",
    "es_label": "San Cristobal de la Habana El Principe",
-   "brand": "San Cristóbal de la Habana",
+   "brand": "San Cristobal de la Habana",
    "fr": 11.1,
    "es": 7.25,
    "diff_pct": -34.7
@@ -2871,7 +2268,7 @@
    "label": "San Cristobal de la Habana La Fuerza",
    "fr_label": "San Cristobal de la Habana La Fuerza",
    "es_label": "San Cristobal de la Habana La Fuerza",
-   "brand": "San Cristóbal de la Habana",
+   "brand": "San Cristobal de la Habana",
    "fr": 22.0,
    "es": 12.3,
    "diff_pct": -44.1
@@ -3061,18 +2458,18 @@
    "fr_label": "Toscano Antico",
    "es_label": "Toscano Antico",
    "brand": "Toscano",
-   "fr": 3.22,
+   "fr": 3.32,
    "es": 1.7,
-   "diff_pct": -47.2
+   "diff_pct": -48.8
   },
   {
    "label": "Toscano Robusto",
    "fr_label": "Toscano Robusto",
    "es_label": "Toscano Robusto",
    "brand": "Toscano",
-   "fr": 3.15,
+   "fr": 3.4,
    "es": 2.2,
-   "diff_pct": -30.2
+   "diff_pct": -35.3
   },
   {
    "label": "Trinidad Coloniales",
@@ -3334,42 +2731,6 @@
    "fr": 9.0,
    "es": 5.1,
    "diff_pct": -43.3
-  },
-  {
-   "label": "Zino Honduras Half Corona",
-   "fr_label": "Zino Honduras Half Corona (coffret)",
-   "es_label": "Zino Honduras Half Corona",
-   "brand": "Zino",
-   "fr": 5.9,
-   "es": 4.9,
-   "diff_pct": -16.9
-  },
-  {
-   "label": "Zino Honduras Robusto",
-   "fr_label": "Zino Honduras Robusto (coffret)",
-   "es_label": "Zino Honduras Robusto",
-   "brand": "Zino",
-   "fr": 8.0,
-   "es": 5.9,
-   "diff_pct": -26.2
-  },
-  {
-   "label": "Zino Honduras Toro",
-   "fr_label": "Zino Honduras Toro (coffret)",
-   "es_label": "Zino Honduras Toro",
-   "brand": "Zino",
-   "fr": 9.0,
-   "es": 6.9,
-   "diff_pct": -23.3
-  },
-  {
-   "label": "Zino Robusto",
-   "fr_label": "Zino Robusto",
-   "es_label": "Zino Robusto",
-   "brand": "Zino",
-   "fr": 8.0,
-   "es": 6.45,
-   "diff_pct": -19.4
   }
  ]
 }
